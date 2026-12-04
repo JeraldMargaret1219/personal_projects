@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "JAMburger",
+    "slug": "flappygame",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.jerald.flappygame",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#EDE7D8"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ]
+    },
+    "plugins": [
+      "expo-audio",
+      "expo-asset",
+      "expo-image"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "151b44c7-cd71-4233-bbbc-11f2132a1df7"
+      }
+    }
+  }
+}
